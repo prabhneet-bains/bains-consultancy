@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+api:
+  security:
+    key: test-api-key
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+  endpoint:
+    health:
+      show-details: always
