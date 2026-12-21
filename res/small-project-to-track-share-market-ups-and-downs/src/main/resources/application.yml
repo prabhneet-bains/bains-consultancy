@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:marketdb;DB_CLOSE_DELAY=-1
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+market:
+  api:
+    base-url: https://api.example.com/quotes
+    timeout-ms: 5000
+    # API key is read from env var MARKET_API_KEY at runtime
+
+scheduler:
+  market-hours:
+    start: "09:00"
+    end: "16:30"
+    timezone: "America/New_York"
